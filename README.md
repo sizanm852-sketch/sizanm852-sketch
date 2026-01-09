@@ -6,9 +6,6 @@
 
 ✨ **Full-Stack Web Developer | JavaScript & Next.js Specialist**
 
-![GitHub followers](https://img.shields.io/github/followers/yourusername?style=flat-square)
-![GitHub stars](https://img.shields.io/github/stars/yourusername?style=flat-square)
-![Profile views](https://komarev.com/ghpvc/?username=yourusername\&style=flat-square)
 
 I build modern, scalable web applications with a strong focus on performance, clean architecture, and great user experience. I work mainly with JavaScript and its ecosystem, and I’m expanding into Python and mobile development with React Native.
 
